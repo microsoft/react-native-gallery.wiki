@@ -43,4 +43,5 @@ To do this:
 
 ## FAQ
 **Q: I have an error with a component but I don't know if the component is a core or community module component?**
+
 A: Open up the source code for the gallery and find the location in the code where the error is occurring. Then scroll up to the top of the page where the import statements occur. Is the component being added from 'react-native' or 'react', then this component is tied to core and would fall under Step 7. Otherwise, is the component being added from another source like 'react-native-datetimepicker', then this component is tied to a community module. At some point we will create a comprehensive list on the RNW website which clearly lists all of the core components we have and the community modules we support, but until that point these steps should guide you in the right direction.
