@@ -1,6 +1,3 @@
-Welcome to the react-native-gallery wiki!
-
-# Contributing to Microsoft/react-native-gallery
 If this is your first time, below are some more detailed steps for getting your branch set up and submitting a PR. You can either do this with the command prompt or with a combination of the command prompt and SourceTree.
 
 ## Setting up your branch for changes
