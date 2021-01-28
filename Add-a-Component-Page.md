@@ -1,5 +1,5 @@
 ## Setup
-Make sure to follow the steps on the Contributing to React Native Gallery page to create a fork of the react-native-gallery repo and an a fresh branch which will contain the change to the repo you made in your page addition.
+Make sure to follow the steps on the [Contributing to React Native Gallery](https://github.com/microsoft/react-native-gallery/wiki/Add-a-Component-Page) page to create a fork of the react-native-gallery repo and an a fresh branch which will contain the change to the repo you made in your page addition.
 
 ## Add Component as a Dependency
 If you are adding a page for a core component you can skip this step; it is only necessary if you are working with a community module. 
