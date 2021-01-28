@@ -10,7 +10,7 @@ If you are adding a page for a core component you can skip this step; it is only
 4. Add community module as an Existing Project to solution.
 5. Add community module project as a reference to rngallery project.
 6. Open pch.h and add "#include <winrt/\<module namespace\>.h>".
-7. Open App.cpp and add "PackageProviders().Append(winrt::<\module namespace\>::ReactPackageProvider());".
+7. Open App.cpp and add "PackageProviders().Append(winrt::<module namespace\>::ReactPackageProvider());".
 
 ## Add Page Source Code
 1. Navigate to react-native-gallery repository in your local file system. Open repository by running `code .` in your Command Line. This will ensure that the linter will properly format your code each time you save. 
