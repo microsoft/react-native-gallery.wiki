@@ -13,7 +13,7 @@ If you are adding a page for a core component you can skip this step; it is only
 7. Open App.cpp and add "PackageProviders().Append(winrt::module_namespace::ReactPackageProvider());".
 
 ## Add Page Source Code
-1. Navigate to react-native-gallery repository in your local file system. Open repository by typing 'code .'. This will ensure that the linter will properly format your code each time you save. 
+1. Navigate to react-native-gallery repository in your local file system. Open repository by running `code .` in your Command Line. This will ensure that the linter will properly format your code each time you save. 
 1. Create a new file in src/examples with the name "<Component>ExamplePage.tsx".
 2. Copy the source code from src/examples/TemplateExamplePage into your new file.
 3. Follow the instructions provided in the comments on the page to replace the data used for the template page with the data for your component.
