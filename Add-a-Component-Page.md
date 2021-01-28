@@ -9,12 +9,12 @@ If you are adding a page for a core component you can skip this step; it is only
 3. Open up windows/rngallery.sln in Visual Studio.
 4. Add community module as an Existing Project to solution.
 5. Add community module project as a reference to rngallery project.
-6. Open pch.h and add "#include <winrt/module_namespace.h>".
-7. Open App.cpp and add "PackageProviders().Append(winrt::module_namespace::ReactPackageProvider());".
+6. Open pch.h and add "#include <winrt/\<module namespace\>.h>".
+7. Open App.cpp and add "PackageProviders().Append(winrt::<\module namespace\>::ReactPackageProvider());".
 
 ## Add Page Source Code
 1. Navigate to react-native-gallery repository in your local file system. Open repository by running `code .` in your Command Line. This will ensure that the linter will properly format your code each time you save. 
-1. Create a new file in src/examples with the name "[Component]ExamplePage.tsx".
+1. Create a new file in src/examples with the name "<\Component\>ExamplePage.tsx".
 2. Copy the source code from src/examples/TemplateExamplePage into your new file.
 3. Follow the instructions provided in the comments on the page to replace the data used for the template page with the data for your component.
 > * If working with a core component use [React Native](https://reactnative.dev/docs/getting-started) website to see the list of prop options for the component.
