@@ -1,7 +1,7 @@
 These steps should be performed after a preview is created for the next release of [Microsoft/react-native-windows](https://github.com/microsoft/react-native-windows). The goal of this process is to check that the new release can be ingested into a standalone RNW app and successfully build and run, to verify that all RNW core components continue to render and operate correctly, and to verify that all community modules with Windows support continue to render and operate correctly.
 
 ## Upgrade RN Gallery to Release Preview
-Assuming the case that you are given 0.xx-preview.x as the release preview that needs to be validated via the gallery, the first step is to create a branch which holds a copy of the gallery that runs on 0.xx-preview.1 RNW. To do this:
+Assuming the case that you are given 0.xx.x-preview.x as the release preview that needs to be validated via the gallery, the first step is to create a branch which holds a copy of the gallery that runs on 0.xx-preview.1 RNW. To do this:
 1. In your fork of RN Gallery create a fresh branch.
 2. Checkout this branch locally.
 3. Run `npx react-native-windows-init --version 0.xx-preview.x --overwrite`.
