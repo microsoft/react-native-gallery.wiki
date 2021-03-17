@@ -5,8 +5,10 @@ Assuming the case that you are given 0.xx.x-preview.x as the release preview tha
 1. In your fork of RN Gallery create a fresh branch.
 2. Checkout this branch locally.
 3. Run `npx react-native-windows-init --version 0.xx-preview.x --overwrite`.
-4. Check to make sure app can still build and run by running `npx react-native run-windows`.
-5. If app fails to build and run, alert RNW developer who asked for this validation to be performed. Detail what errors/issues are occurring. This means a change to the preview code will be necessary.
+4. Run `npx react-native autolink-windows` to autolink native modules.
+5. If there are any other updates needed to the windows .sln file, you'll have to re-add in those updates now.
+6. Check to make sure app can still build and run by running `npx react-native run-windows`.
+7. If app fails to build and run, alert RNW developer who asked for this validation to be performed. Detail what errors/issues are occurring. This means a change to the preview code will be necessary.
 
 ## Validate Component Functionality
 To do this:
