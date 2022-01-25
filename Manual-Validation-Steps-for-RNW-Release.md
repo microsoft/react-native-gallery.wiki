@@ -35,12 +35,14 @@ To do this:
 6. If an error/issue occurred with a community module (could be on a Component Page or else where in the app), file an issue in [Microsoft/react-native-windows](https://github.com/microsoft/react-native-windows) which states that the new RNW release will break <x> community module and that the module will needed to be updated in order to be compatible with 0.xx. Make sure to describe the break as detailed as possible. Then alert the RNW developer who asked for this validation of the error with the module and that you have filed an issue.
 7. If an error/issue occurred with a core component (could be on a Component Page or else where in the app), alert RNW developer who asked for this validation to be performed. Detail what errors/issues are occurring. This means a change to the preview code will be necessary.
 
-## Saving A Copy of Upgraded RN Gallery
-1. Create a branch named 0.xx-preview.x in Microsoft/react-native-gallery.
-2. Push your local changes to react-native-gallery containing the version upgrade to your fork of the repo.
-3. Create a pull request from your branch to the 0.xx-preview.x branch.
-4. Merge the pull request.
-5. Now there is a copy of the upgraded gallery in the original repo, so others can download and access it. 
+## Check Release Build
+Sometimes issues only appear in a Release build on an RNW app. Make sure to also test that React Native Gallery can successfully build in release via `npx react-native run-windows --release`. Then, install and run the app, checking to see that the app pages still load and that components still render and behave correctly.
+
+## Verify with WACK
+1. Go to Publish > Create App Package > Sideloading > Select Gallery Certificate > Select Release for x86 and x64 > Create Package.
+2. Open the Windows Application Certification Kit.
+3. Select your newly created app package and run all tests.
+4. Confirm that React Native Gallery passes WACK.
 
 ## FAQ
 **Q: I have an error with a component but I don't know if the component is a core or community module component?**
