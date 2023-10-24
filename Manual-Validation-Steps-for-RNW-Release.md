@@ -8,8 +8,9 @@ Assuming the case that you are given 0.xx.x-preview.x as the release preview tha
 (find the version here: https://www.npmjs.com/package/react-native-windows?activeTab=versions)
 4. Run `npx react-native autolink-windows` to autolink native modules.
 5. If there are any other updates needed to the windows .sln file, you'll have to re-add in those updates now.
-6. Check to make sure app can still build and run by running `npx react-native run-windows`.
-7. If app fails to build and run, alert RNW developer who asked for this validation to be performed. Detail what errors/issues are occurring. This means a change to the preview code will be necessary.
+6. Restore `MainPage.xaml`
+7. Check to make sure app can still build and run by running `npx react-native run-windows`.
+8. If app fails to build and run, alert RNW developer who asked for this validation to be performed. Detail what errors/issues are occurring. This means a change to the preview code will be necessary.
 
 ## Validate Component Functionality
 To do this:
