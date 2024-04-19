@@ -13,6 +13,8 @@ Now that your branch is set up and ready for commits, go ahead and fix the bug y
 ## Verify your changes
 Manually test your fix, and ensure that all tests are in a good state.
 
+Note: If you update snapshots in a branch on the Gallery repo, it will update the timeZoneOffsetInSeconds property in the snapshots to -28800. Currently, this will fail in CI as the timezone when running the snapshot test in CI is different. You will need to manually set the timeZoneOffsetInSeconds value in your snapshots to '-0' after running the `updateSnapshots` command.
+
 ## Commit your changes
 **SourceTree**: In SourceTree, click on commit in the top left. This won't actually do anything to your files, it will just change to show the commit UI. In the bottom container, stage all of the files you want to submit by selecting them and clicking "Stage". Add a short message in the textbox at the bottom on what is included in your change. This will not show as your entire submission text, just for this commit.
 
