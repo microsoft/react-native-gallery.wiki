@@ -14,6 +14,9 @@ Some older community module may not support autolinking. If that's the case foll
 1. Open pch.h and add `#include <winrt/\<module namespace\>.h>`.
 1. Open App.cpp and add `PackageProviders().Append(winrt::<module namespace\>::ReactPackageProvider());`.
 
+### Patching
+Some modules are fine to include directly... others need to be patched from time to time. We use [patch-package](https://www.npmjs.com/package/patch-package) to accomplish this. As that this app is meant to be an example of best practices, open an issue and an issue on the source repo for the problem you are patching around.
+
 ## Add Page Source Code
 1. Navigate to react-native-gallery repository in your local file system. Open repository by running `code .` in your Command Line. This will ensure that the linter will properly format your code each time you save. 
 1. Create a new file in `src/examples` with the name "\<Component>ExamplePage.tsx".
