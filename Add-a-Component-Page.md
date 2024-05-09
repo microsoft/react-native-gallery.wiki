@@ -40,6 +40,7 @@ export const RNGalleryList: Array<IRNGalleryExample> = [
     imageIcon: require('../assets/ControlImages/TextBlock.png'),
     subtitle: 'A short description of this component.',
     type: 'Text',
+    new: true
   },
 ];
 ```
@@ -52,3 +53,21 @@ Where do these values come from?
 | imageIcon | *Optional* A full color image icon, [matching WinUI gallery if a similar control exists](https://github.com/microsoft/WinUI-Gallery/tree/main/WinUIGallery/Assets/ControlImages) |
 | subtitle | A short description of your component, displayed on the component browsing pages. |
 | type | One of the catgories of component pages, defined by the `RNGalleryCategories` array in the same file. |
+| new | Set if true if your component is new. After each major release of Gallery, these values should be cleared. |
+| updated | Set if true if your component had significant updates. After each major release of Gallery, these values should be cleared. |
+
+## Add to snapshot testing
+
+1. Edit `__tests__/App-test.js`
+1. Import your component 
+1. Add a `test` method that invokes your component
+```
+import {FooExamplePage} from '../src/examples/FooExamplePage';
+
+test('Foo Example Page', () => {
+  const tree = create(<FooExamplePage/>).toJSON();
+  expect(tree).toMatchSnapshot();
+});
+```
+
+4. Run the snapshot tests to generate changes to the `__tests__\__snapshots__\App-test.js.snap` file, which you should include in your commit
