@@ -11,6 +11,7 @@ Assuming the case that you are given 0.xx.x-preview.x as the release preview tha
 6. Restore `MainPage.xaml`
 7. Check to make sure app can still build and run by running `npx react-native run-windows`.
 8. If app fails to build and run, alert RNW developer who asked for this validation to be performed. Detail what errors/issues are occurring. This means a change to the preview code will be necessary.
+9. Push as a Draft PR to see if CI runs correctly. (it is also helpful to keep this draft as a starting point for when we actually bump gallery to the next release)
 
 ## Validate Component Functionality
 To do this:
