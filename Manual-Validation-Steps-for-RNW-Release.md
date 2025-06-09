@@ -6,6 +6,7 @@ Assuming the case that you are given 0.xx.x-preview.x as the release preview tha
 2. Checkout this branch locally.
 3. Update package.json for NewArch for RNW and RN versions.
 3. Run `npx react-native-windows-init --version 0.xx-preview.x --overwrite`.  [OLD]
+
 Run `npx react-native init-windows --overwrite` [NEW]
 (find the version here: https://www.npmjs.com/package/react-native-windows?activeTab=versions)
 4. Run `npx react-native autolink-windows` to autolink native modules.
