@@ -5,8 +5,8 @@ Assuming the case that you are given 0.xx.x-preview.x as the release preview tha
 1. In your fork of RN Gallery create a fresh branch.
 2. Checkout this branch locally.
 3. Update package.json for NewArch for RNW and RN versions.
-3. Run `npx react-native-windows-init --version 0.xx-preview.x --overwrite`.  [OLD]
-(find the version here: https://www.npmjs.com/package/react-native-windows?activeTab=versions). This is for > 0.76: Run `npx react-native init-windows --overwrite` [NEW]
+3. Run `npx react-native-windows-init --version 0.xx-preview.x --overwrite`.  [OLD <= 0.76]
+(find the version here: https://www.npmjs.com/package/react-native-windows?activeTab=versions). This is for > 0.76: Run `npx react-native init-windows --overwrite` [NEW > 0.76]
 4. Run `npx react-native autolink-windows` to autolink native modules.
 5. If there are any other updates needed to the windows .sln file, you'll have to re-add in those updates now.
 6. Restore `MainPage.xaml`
