@@ -43,6 +43,8 @@ To do this:
 Sometimes issues only appear in a Release build on an RNW app. Make sure to also test that React Native Gallery can successfully build in release via `npx react-native run-windows --release`. Then, install and run the app, checking to see that the app pages still load and that components still render and behave correctly.
 
 ## Verify with WACK
+Here's the documentation for WACK (https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-app-certification-kit) - "To get your app [Windows Certified](https://learn.microsoft.com/en-us/windows/win32/win_cert/windows-certification-portal) or prepare it for [publication to the Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/create-app-submission?pivots=store-installer-msix), you should validate and test it locally first. This topic shows you how to install and run the [Windows App Certification Kit](https://developer.microsoft.com/windows/develop/app-certification-kit) to ensure your app is safe and efficient."
+
 1. Go to Publish > Create App Package > Sideloading > Select Gallery Certificate > Select Release for x86 and x64 > Create Package.
 2. Open the Windows Application Certification Kit.
 3. Select your newly created app package and run all tests.
