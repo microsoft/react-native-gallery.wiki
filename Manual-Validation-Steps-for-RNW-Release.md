@@ -45,10 +45,11 @@ Sometimes issues only appear in a Release build on an RNW app. Make sure to also
 ## Verify with WACK
 Here's the documentation for WACK (https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-app-certification-kit) - "To get your app [Windows Certified](https://learn.microsoft.com/en-us/windows/win32/win_cert/windows-certification-portal) or prepare it for [publication to the Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/create-app-submission?pivots=store-installer-msix), you should validate and test it locally first. This topic shows you how to install and run the [Windows App Certification Kit](https://developer.microsoft.com/windows/develop/app-certification-kit) to ensure your app is safe and efficient."
 
-1. Go to Publish > Create App Package > Sideloading > Select Gallery Certificate > Select Release for x86 and x64 > Create Package.
-2. Open the Windows Application Certification Kit.
-3. Select your newly created app package and run all tests.
-4. Confirm that React Native Gallery passes WACK.
+1. On Visual Studio Click on Project > Publish
+2. Go to Publish > Create App Package > Sideloading > Select Gallery Certificate > Select Release for x86 and x64 > Create Package.
+3. Open the Windows Application Certification Kit.
+4. Select your newly created app package and run all tests.
+5. Confirm that React Native Gallery passes WACK.
 
 ## FAQ
 **Q: I have an error with a component but I don't know if the component is a core or community module component?**
